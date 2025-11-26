@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Legal Document Analyzer Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Legal Document Analyzer</h1>
+    <p>Upload contracts and get AI-generated summaries, risk alerts, and clause comparisons.</p>
+  </header>
+
+  <main>
+    <section class="upload-section">
+      <form id="uploadForm">
+        <input type="file" id="fileInput" accept=".pdf" required>
+        <button type="submit">Analyze Document</button>
+      </form>
+      <div id="loader" class="hidden">Analyzing... <span class="spinner"></span></div>
+    </section>
+
+    <section id="results" class="hidden dashboard">
+      <div class="card">
+        <h2>Summary</h2>
+        <p id="summaryText"></p>
+      </div>
+      <div class="card">
+        <h2>Risks</h2>
+        <p id="risksText"></p>
+      </div>
+      <div class="card">
+        <h2>Clause Comparison</h2>
+        <p id="comparisonText"></p>
+      </div>
+      <button id="downloadBtn">Download Report</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 LegalDoc AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
