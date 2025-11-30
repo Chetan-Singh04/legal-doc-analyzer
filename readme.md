@@ -32,7 +32,7 @@ A web-based tool that enables small businesses to upload legal documents (PDF co
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/legal-doc-analyzer.git
+git clone https://github.com/Chetan-Singh04/legal-doc-analyzer
 cd legal-doc-analyzer
 ````
 
