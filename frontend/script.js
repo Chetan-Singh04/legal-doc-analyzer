@@ -27,8 +27,9 @@ uploadForm.addEventListener("submit", async (e) => {
 
     document.getElementById("summaryText").innerText = data.summary || "No summary available.";
     document.getElementById("risksText").innerText = data.risks || "No risks detected.";
+    const similarity = data.comparison?.similarity_score || "N/A";
     document.getElementById("comparisonText").innerText =
-      `Termination Clause Similarity: ${data.termination_similarity || "N/A"}`;
+      `Clause Similarity Score: ${similarity}`;
 
     loader.classList.add("hidden");
     resultsDiv.classList.remove("hidden");
